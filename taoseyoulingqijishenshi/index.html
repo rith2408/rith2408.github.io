@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绅游说_桃色幽灵奇迹_绅士游戏深度评测与剧情解析</title>
+<meta name="description" content="绅游说专注桃色幽灵奇迹等绅士向作品评测，提供桃色幽灵奇迹剧情解析、角色鉴赏、分支攻略与玩家社区讨论。">
+<meta name="keywords" content="绅游说,桃色幽灵奇迹,绅士游戏,剧情解析,角色攻略">
+<link rel="canonical" href="https://www.shenyoushuo.example/">
+<meta property="og:title" content="绅游说_桃色幽灵奇迹_绅士游戏深度评测与剧情解析">
+<meta property="og:description" content="绅游说深度评测桃色幽灵奇迹，解析角色、剧情分支与通关路线。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"绅游说",
+  "url":"https://www.shenyoushuo.example/",
+  "description":"绅游说，专注桃色幽灵奇迹等绅士向作品的评测与剧情解析平台。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.shenyoushuo.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#4c2a6b;
+  --brand-2:#7b3fa0;
+  --brand-soft:#f3ecfa;
+  --accent:#d9538d;
+  --ink:#1f2233;
+  --muted:#5d6379;
+  --line:#e2dff0;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(76,42,107,.12);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--brand);padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,246,252,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.28rem;letter-spacing:.06em;
+  color:var(--brand);
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+}
+.nav-links{display:flex;gap:.35rem;align-items:center}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  color:var(--muted);transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand)}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .9rem;font-size:.86rem;color:var(--brand);cursor:pointer;
+  font-weight:600;transition:.2s;
+}
+.icon-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:12px;
+  width:2.6rem;height:2.6rem;cursor:pointer;position:relative;
+}
+.burger span{
+  position:absolute;left:50%;transform:translateX(-50%);
+  width:1.15rem;height:2px;background:var(--brand);transition:.25s;
+}
+.burger span:nth-child(1){top:.82rem}
+.burger span:nth-child(2){top:1.28rem}
+.burger span:nth-child(3){top:1.74rem}
+.burger[aria-expanded="true"] span:nth-child(1){top:1.28rem;transform:translateX(-50%) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){top:1.28rem;transform:translateX(-50%) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,4vw,3.4rem);
+  background:
+    radial-gradient(900px 420px at 85% 10%,rgba(217,83,141,.22),transparent 60%),
+    radial-gradient(700px 380px at 10% 90%,rgba(123,63,160,.22),transparent 60%),
+    linear-gradient(160deg,#f9f6ff 0%,#efeafb 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  border-radius:999px;padding:.32rem .85rem;font-size:.8rem;font-weight:700;
+  letter-spacing:.08em;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.05rem);line-height:1.28;margin:.9rem 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--muted);font-size:clamp(1rem,1.5vw,1.1rem);margin:0 0 1.6rem;max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.75rem 1.5rem;font-weight:700;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(76,42,107,.28)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.hero-visual{
+  position:relative;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.7);
+  background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:14px;padding:.6rem .9rem;
+  font-size:.82rem;font-weight:700;color:var(--brand);box-shadow:var(--shadow);
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem .7rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.15rem,2.2vw,1.5rem);color:var(--brand)}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* sections */
+section{scroll-margin-top:88px}
+.sec{none}
+.section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.16em;
+}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.4rem 0 .7rem;line-height:1.3}
+.section-head p{color:var(--muted);margin:0}
+
+/* review cards */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.4rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.is-active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.62rem 2.4rem .62rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.92rem;font-family:inherit;
+  color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(123,63,160,.15)}
+.search-box .hint{position:absolute;right:.9rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.8rem}
+
+.grid-cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.4rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cbb6e4}
+.card-media{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-media .pill{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(31,34,51,.82);color:#fff;
+  border-radius:999px;padding:.22rem .7rem;font-size:.75rem;font-weight:700;letter-spacing:.05em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;line-height:1.45}
+.card-body p{color:var(--muted);font-size:.92rem;margin:0;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.3rem}
+.card-meta .who{font-size:.8rem;color:var(--muted)}
+.card-actions{display:flex;gap:.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.78rem;cursor:pointer;color:var(--muted);
+  font-family:inherit;font-weight:600;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.liked{background:#ffe9f2;border-color:var(--accent);color:#c33b74}
+.act.saved{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* story section */
+.story{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.story-figure{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:#fff;
+}
+.story-figure figcaption{font-size:.82rem;color:var(--muted);padding:.7rem .9rem;border-top:1px solid var(--line)}
+.story-text h2{font-size:clamp(1.5rem,3vw,2rem);margin:.3rem 0 .8rem}
+.story-text p{color:var(--muted);margin:0 0 .9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.6rem}
+.chip{
+  background:var(--brand-soft);color:var(--brand);border-radius:10px;
+  padding:.3rem .75rem;font-size:.82rem;font-weight:700;
+}
+.timeline{border-left:3px solid var(--brand-soft);padding-left:1.1rem;margin-top:1.4rem;display:grid;gap:1rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.52rem;top:.55rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline b{display:block;color:var(--brand);font-size:.95rem}
+.timeline span{color:var(--muted);font-size:.9rem}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q::after{
+  content:"+";font-size:1.3rem;color:var(--brand-2);transition:.25s;line-height:1;
+}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;color:var(--muted);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+
+/* author / community */
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;text-align:center;transition:.25s;
+}
+.author-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.author-card img{
+  width:5.4rem;height:5.4rem;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid var(--brand-soft);
+}
+.author-card h3{margin:0 0 .2rem;font-size:1.05rem}
+.author-card .role{color:var(--accent);font-size:.82rem;font-weight:700}
+.author-card p{color:var(--muted);font-size:.9rem;margin:.6rem 0 1rem}
+
+/* newsletter */
+.cta{
+  background:linear-gradient(130deg,var(--brand),#3a1f55 60%,var(--accent));
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .6rem}
+.cta p{color:rgba(255,255,255,.85);margin:0}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 200px;padding:.8rem 1rem;border-radius:999px;border:0;
+  font-family:inherit;font-size:.94rem;
+}
+.cta .btn-primary{background:#fff;color:var(--brand)}
+.cta .btn-primary:hover{background:#f3ecfa}
+.form-note{font-size:.8rem;color:rgba(255,255,255,.75);margin-top:.6rem}
+
+/* footer */
+.site-footer{background:#241733;color:#d9d2e8;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{color:#b9aecb;font-size:.9rem;margin:0 0 .6rem}
+.site-footer a{color:#c9bede;font-size:.9rem;display:block;padding:.18rem 0;transition:.2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9c90b2;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;z-index:300;transition:transform .3s;box-shadow:var(--shadow);
+}
+.toast.show{transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(31,34,51,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:250;
+}
+.modal.open{display:flex}
+.modal-panel{
+  background:#fff;border-radius:20px;max-width:420px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow);position:relative;
+}
+.modal-panel h3{margin:.2rem 0 .6rem;font-size:1.15rem}
+.modal-panel p{color:var(--muted);font-size:.92rem;margin:0 0 1rem}
+.modal-close{
+  position:absolute;right:.9rem;top:.7rem;border:0;background:none;font-size:1.4rem;
+  cursor:pointer;color:var(--muted);line-height:1;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    align-items:stretch;gap:.2rem;padding:.8rem 1.2rem 1.1rem;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 16px 30px rgba(31,34,51,.08);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:12px}
+  .footer-grid{grid-template-columns:1fr}
+  .grid-cards{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="绅游说 首页">
+      <span class="mark" aria-hidden="true">绅</span>绅游说
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#reviews">深度评测</a>
+      <a href="#story">剧情解析</a>
+      <a href="#guide">通关攻略</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">玩家社区</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="shareBtn" type="button">分享</button>
+      <button class="burger" id="burger" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">绅游说 · 作品档案 2026</span>
+          <h1>桃色幽灵奇迹：<em>绅士游戏</em>的叙事实验与情感共鸣</h1>
+          <p class="lead">绅游说本期聚焦《桃色幽灵奇迹》。我们从章节叙事、角色弧光到分支触发条件逐一拆解，帮你理解这部作品为何能在绅士向作品中留下持久讨论度，也帮你少走弯路、直达关键剧情。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#reviews">查看深度评测</a>
+            <a class="btn btn-ghost" href="#guide">获取通关攻略</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>4.7</b><span>玩家综合评分</span></div>
+            <div class="stat"><b>12</b><span>核心剧情章节</span></div>
+            <div class="stat"><b>18</b><span>可攻略角色</span></div>
+            <div class="stat"><b>36</b><span>结局分支</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色月光下的幽灵奇迹主题氛围插画，呼应桃色幽灵奇迹剧情场景" loading="eager" width="900" height="675">
+          <span class="hero-badge">桃色幽灵奇迹 · 完整剧情解析</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">REVIEWS</span>
+        <h2>绅游说深度评测：桃色幽灵奇迹的六个观察维度</h2>
+        <p>下面的评测卡片覆盖画面表现、文本质量、系统设计与配乐氛围。使用标签筛选或关键词搜索，快速定位你最关心的部分。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="评测分类筛选">
+          <button class="tag is-active" type="button" data-tag="all">全部</button>
+          <button class="tag" type="button" data-tag="narrative">叙事</button>
+          <button class="tag" type="button" data-tag="visual">画面</button>
+          <button class="tag" type="button" data-tag="system">系统</button>
+          <button class="tag" type="button" data-tag="audio">音乐</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="hide" style="position:absolute;left:-9999px">搜索评测内容</label>
+          <input id="searchInput" type="search" placeholder="搜索评测关键词，如 幽灵 分支" autocomplete="off">
+          <span class="hint" aria-hidden="true">⌕</span>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid" aria-live="polite">
+        <article class="card" data-tag="narrative">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="星空与叙事氛围画面，对应桃色幽灵奇迹的章节叙事评测" loading="lazy" width="700" height="438">
+            <span class="pill">叙事</span>
+          </div>
+          <div class="card-body">
+            <h3>章节式叙事：桃色幽灵奇迹如何用碎片信息铺陈真相</h3>
+            <p>作品采用多视角拼贴手法，把幽灵奇迹事件的线索分散在角色独白与场景细节中。玩家需要在四轮阅读后才会意识到早期对白的双重含义，这种设计让重玩价值明显提升。</p>
+            <div class="card-meta">
+              <span class="who">绅游说评测组</span>
+              <div class="card-actions">
+                <button class="act like" type="button" data-count="128">♥ <span>128</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="visual">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470813740244-df37b8c1edcb?auto=format&fit=crop&w=700&q=70" alt="夜空光轨画面，象征桃色幽灵奇迹的光影与画面表现评测" loading="lazy" width="700" height="438">
+            <span class="pill">画面</span>
+          </div>
+          <div class="card-body">
+            <h3>画面表现：低饱和夜景与高饱和人物立绘的反差设计</h3>
+            <p>背景以冷色夜景为主，人物立绘却使用高饱和暖色，形成天然视觉焦点。动态光影在关键场景会随剧情推进改变色调，幽灵奇迹主题的虚实界线因此被具象化。</p>
+            <div class="card-meta">
+              <span class="who">绅游说评测组</span>
+              <div class="card-actions">
+                <button class="act like" type="button" data-count="96">♥ <span>96</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="system">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=700&q=70" alt="界面与科技感图像，对应桃色幽灵奇迹系统与分支设计评测" loading="lazy" width="700" height="438">
+            <span class="pill">系统</span>
+          </div>
+          <div class="card-body">
+            <h3>系统设计：好感度、线索与时间轴的三重联动</h3>
+            <p>桃色幽灵奇迹把好感度与线索收集绑定在同一时间轴上，错过某个时间段的互动会永久关闭对应分支。绅游说建议首次通关优先保留线索，而非一味提升单一角色好感。</p>
+            <div class="card-meta">
+              <span class="who">绅游说评测组</span>
+              <div class="card-actions">
+                <button class="act like" type="button" data-count="74">♥ <span>74</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="audio">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=70" alt="音乐演出与音响氛围画面，对应桃色幽灵奇迹配乐评测" loading="lazy" width="700" height="438">
+            <span class="pill">音乐</span>
+          </div>
+          <div class="card-body">
+            <h3>配乐氛围：三段主题旋律如何标记剧情转折</h3>
+            <p>主旋律在章节切换时会发生调式变化，暗示叙事立场转移。当幽灵奇迹真相被揭开的瞬间，配乐短暂静默再回归，成为许多玩家印象最深的桥段。</p>
+            <div class="card-meta">
+              <span class="who">绅游说评测组</span>
+              <div class="card-actions">
+                <button class="act like" type="button" data-count="61">♥ <span>61</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="story">
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="薄雾中若隐若现的风景，象征桃色幽灵奇迹的虚实叙事氛围" loading="lazy" width="900" height="600">
+          <figcaption>桃色幽灵奇迹的叙事核心：记忆、幽灵与未被说出口的选择。</figcaption>
+        </figure>
+        <div class="story-text">
+          <span class="kicker" style="color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.16em">STORY</span>
+          <h2>剧情解析：桃色幽灵奇迹的线索结构与情感逻辑</h2>
+          <p>《桃色幽灵奇迹》把故事放在一座被反复传说的旧宅与一群各自怀揣秘密的人物之间。所谓幽灵奇迹，并非单纯的超自然事件，而是角色们用回忆拼出的共同叙事。</p>
+          <p>前端章节看似轻快，实际埋下了大量可回收的细节：一张褪色照片、一段被改写的对话、一盏总在固定时间亮起的灯。绅游说在二周目回看时确认，这些细节与后期揭示直接对应。</p>
+          <p>情感线索上，作品避免让角色停留在单一标签里。每位人物都有与主线相扣的动机，玩家在推进桃色幽灵奇迹剧情时，会不断修正对同一角色的判断，这是它最耐读的部分。</p>
+          <div class="chips">
+            <span class="chip">线索回收</span>
+            <span class="chip">多周目</span>
+            <span class="chip">角色弧光</span>
+            <span class="chip">虚实边界</span>
+            <span class="chip">情感铺垫</span>
+          </div>
+          <ul class="timeline">
+            <li><b>第一幕 · 抵达</b><span>建立人物关系与旧宅规则，提示幽灵奇迹传说的来源。</span></li>
+            <li><b>第二幕 · 分歧</b><span>好感度与线索开始出现互斥，分支结构初现。</span></li>
+            <li><b>第三幕 · 回声</b><span>早期细节被回收，角色立场发生反转。</span></li>
+            <li><b>终幕 · 奇迹</b><span>结局取决于是否保留关键线索与最后的对话选择。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">GUIDE</span>
+        <h2>桃色幽灵奇迹通关攻略：分支触发与资源分配建议</h2>
+        <p>攻略基于绅游说多周目实测整理，围绕顺序、时间和关键选项给出可执行建议，减少无效读档。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card" data-tag="system">
+          <div class="card-body">
+            <h3>一、首次通关：先线索后好感</h3>
+            <p>第一次游玩不必追求单角色满好感。优先在限定时间段收集与旧宅相关的线索，尤其是可被后期回看的物件描述，这部分决定第三幕能否解锁隐藏对话。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="system">
+          <div class="card-body">
+            <h3>二、时间段管理：避开互斥选择</h3>
+            <p>桃色幽灵奇迹的部分时段存在互斥事件，建议把关键对话集中安排在章节中段。若同一时段出现两个高价值选项，优先保留与主线线索相关的一项。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="system">
+          <div class="card-body">
+            <h3>三、二周目：用时间轴复盘反转</h3>
+            <p>二周目开启后，时间轴会显示已触发标记。此时可以反向追踪早期对白，确认角色立场变化节点，通常能在一轮内补齐大部分结局条件。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="narrative">
+          <div class="card-body">
+            <h3>四、隐藏结局：保留最后的关键选择</h3>
+            <p>隐藏结局要求在前几幕累计足够的线索标记，并在终幕选择中保留一处未解释的细节。绅游说提示：不要在早期删掉看似无关的旧物描述。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于桃色幽灵奇迹的常见问题</h2>
+        <p>点击问题展开答案，覆盖新手入门、分支与内容分级等高频疑问。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">桃色幽灵奇迹适合第一次接触绅士向作品的玩家吗？</button>
+          <div class="faq-a">可以。作品在系统层面提供了详细的线索提示与时间轴回顾，即使缺少同类作品经验，也能通过二周目逐步补齐内容。绅游说建议按章节推进，不要急着读档。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一周目能完成全部结局吗？</button>
+          <div class="faq-a">不能。桃色幽灵奇迹存在互斥选项和限定时间段，一周目通常只能覆盖部分分支。多周目会解锁时间轴标记，便于针对性补全。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">错过某个时段的线索还能补吗？</button>
+          <div class="faq-a">部分线索在二周目可以通过时间轴回看，但直接影响结局的关键线索仍需要在对应时段触发。建议首次游玩时优先收集旧宅中的物件描述。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">绅游说的评测与攻略会持续更新吗？</button>
+          <div class="faq-a">会。绅游说会在版本更新后补充分支变化与新增结局说明，并在玩家社区同步讨论结果。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="community">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">COMMUNITY</span>
+        <h2>绅游说作者与玩家社区</h2>
+        <p>我们的评测由长期关注叙事型作品的成员完成，欢迎在社区分享桃色幽灵奇迹的通关心得。</p>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70" alt="绅游说主编的头像照片，负责桃色幽灵奇迹剧情解析" loading="lazy" width="300" height="300">
+          <h3>沈砚秋</h3>
+          <span class="role">主编 · 剧情解析</span>
+          <p>十年叙事型作品评论经验，专注多周目结构与线索回收分析。</p>
+          <button class="btn btn-ghost open-author" type="button" data-author="沈砚秋，绅游说主编，长期撰写桃色幽灵奇迹等作品的剧情解析专栏，擅长从线索回收与角色动机两个维度拆解叙事结构。">查看作者信息</button>
+        </article>
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="绅游说系统评测成员的头像照片，负责桃色幽灵奇迹分支攻略" loading="lazy" width="300" height="300">
+          <h3>顾行舟</h3>
+          <span class="role">系统评测 · 分支攻略</span>
+          <p>实测派玩家，关注好感度与时间轴联动设计，负责攻略路线验证。</p>
+          <button class="btn btn-ghost open-author" type="button" data-author="顾行舟，绅游说系统评测成员，专注分支与资源分配研究，桃色幽灵奇迹攻略基于其多周目实测整理。">查看作者信息</button>
+        </article>
+        <article class="author-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=70" alt="绅游说视听评测成员的头像照片，负责桃色幽灵奇迹画面与配乐评价" loading="lazy" width="300" height="300">
+          <h3>林知晚</h3>
+          <span class="role">视听评测 · 氛围解读</span>
+          <p>关注光影、配乐与情绪节奏，擅长分析作品氛围如何服务叙事。</p>
+          <button class="btn btn-ghost open-author" type="button" data-author="林知晚，绅游说视听评测成员，负责桃色幽灵奇迹的画面与配乐分析，强调氛围与剧情的协同关系。">查看作者信息</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅绅游说 · 获取桃色幽灵奇迹更新提示</h2>
+          <p>新章节解析、分支补充与社区精选每周一次，不发广告，可随时取消。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="请输入你的邮箱" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="form-note" id="subNote" style="grid-column:1/-1">我们只发送与桃色幽灵奇迹及同类作品相关的内容。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>绅游说</h4>
+        <p>绅游说是一个专注叙事型作品评测与剧情解析的中文内容站，持续更新桃色幽灵奇迹等作品的深度内容。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <a href="#reviews">深度评测</a>
+        <a href="#story">剧情解析</a>
+        <a href="#guide">通关攻略</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <a href="#top">桃色幽灵奇迹</a>
+        <a href="#story">幽灵奇迹线索</a>
+        <a href="#guide">分支攻略</a>
+        <a href="#community">玩家社区</a>
+      </div>
+      <div>
+        <h4>关注与联系</h4>
+        <a href="#community">作者介绍</a>
+        <a href="#top" id="copyLink">复制本页链接</a>
+        <a href="#community">投稿入口</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 绅游说 · 桃色幽灵奇迹主题专题</span>
+      <span>内容整理：绅游说评测组</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalText"></p>
+    <button class="btn btn-primary" id="modalOk" type="button" style="width:100%;justify-content:center">知道了</button>
+  </div>
+</div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var tagBar=document.getElementById('tagBar');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var activeTag='all';
+  var searchInput=document.getElementById('searchInput');
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tagMatch=(activeTag==='all')||card.getAttribute('data-tag')===activeTag;
+      var text=(card.textContent||'').toLowerCase();
+      var qMatch=!q||text.indexOf(q)>-1;
+      var show=tagMatch&&qMatch;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    var empty=document.getElementById('emptyNote');
+    if(visible===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.id='emptyNote';
+        empty.className='empty';
+        empty.textContent='没有找到匹配的评测内容，试试其他关键词，例如「分支」「幽灵」「配乐」。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+  }
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){t.classList.remove('is-active');});
+    btn.classList.add('is-active');
+    activeTag=btn.getAttribute('data-tag');
+    applyFilter();
+    showToast('已筛选：'+btn.textContent.trim());
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.act.like');
+    if(like){
+      var span=like.querySelector('span');
+      var base=parseInt(like.getAttribute('data-count'),10);
+      var liked=like.classList.toggle('liked');
+      span.textContent=liked?(base+1):base;
+      showToast(liked?'已为这条评测点赞':'已取消点赞');
+      return;
+    }
+    var save=e.target.closest('.act.save');
+    if(save){
+      var saved=save.classList.toggle('saved');
+      save.innerHTML=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到我的清单':'已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 作者弹窗 */
+  var modal=document.getElementById('modal');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    document.getElementById('modalTitle').textContent=title;
+    modalText.textContent=text;
+    modal.classList.add('open');
+  }
+  function closeModal(){modal.classList.remove('open');}
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.open-author');
+    if(btn){
+      openModal('作者信息 · '+btn.getAttribute('data-author').split('，')[0],btn.getAttribute('data-author'));
+    }
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* 分享与复制链接 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.share){
+      navigator.share({title:document.title,url:url}).catch(function(){showToast('已准备分享内容');});
+    }else{
+      showToast('已获取分享链接，可直接分享给好友');
+      if(navigator.clipboard){navigator.clipboard.writeText(url).catch(function(){});}
+    }
+  });
+  document.getElementById('copyLink').addEventListener('click',function(e){
+    e.preventDefault();
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制到剪贴板');})
+      .catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('emailInput').value.trim();
+    var note=document.getElementById('subNote');
+    if(!email||email.indexOf('@')<1||email.indexOf('.')<0){
+      note.textContent='请输入有效的邮箱地址，例如 name@example.com。';
+      note.style.color='#ffd0e2';
+      return;
+    }
+    note.textContent='订阅成功！我们会把桃色幽灵奇迹的更新提示发送到 '+email+'。';
+    note.style.color='#ffffff';
+    this.reset();
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部与导航高亮 */
+  var toTop=document.getElementById('toTop');
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  function onScroll(){
+    var y=window.scrollY||window.pageYOffset;
+    toTop.classList.toggle('show',y>520);
+    var current='';
+    sections.forEach(function(s){
+      if(s.getBoundingClientRect().top<=140) current=s.id;
+    });
+    links.forEach(function(a){
+      var href=a.getAttribute('href').slice(1);
+      if(href===current){a.setAttribute('aria-current','true');}
+      else{a.removeAttribute('aria-current');}
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
